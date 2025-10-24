@@ -1,5 +1,8 @@
+<script setup>
+
+navigateTo('/Login');
+</script>
+
 <template>
-  <div>
-    <NuxtPage />
-  </div>
+  <div>Redirecting to login...</div>
 </template>
